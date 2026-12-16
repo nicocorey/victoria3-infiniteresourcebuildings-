@@ -4,7 +4,10 @@ building_infres_rye_farm = {
 
 	can_build_private = {
 		OR = {
-			scope:investor_country = { is_player = yes }
+			AND = {
+				scope:investor_country = { is_player = yes }
+				has_game_rule = infres_private_construction_allowed
+			}
 			AND = {
 				has_game_rule = infres_player_and_ai_allowed
 				has_game_rule = infres_private_construction_allowed
@@ -50,7 +53,10 @@ building_infres_rye_farm = {
 building_infres_wheat_farm = {
 	can_build_private = {
 		OR = {
-			scope:investor_country = { is_player = yes }
+			AND = {
+				scope:investor_country = { is_player = yes }
+				has_game_rule = infres_private_construction_allowed
+			}
 			AND = {
 				has_game_rule = infres_player_and_ai_allowed
 				has_game_rule = infres_private_construction_allowed
@@ -96,7 +102,10 @@ building_infres_wheat_farm = {
 building_infres_rice_farm = {
 	can_build_private = {
 		OR = {
-			scope:investor_country = { is_player = yes }
+			AND = {
+				scope:investor_country = { is_player = yes }
+				has_game_rule = infres_private_construction_allowed
+			}
 			AND = {
 				has_game_rule = infres_player_and_ai_allowed
 				has_game_rule = infres_private_construction_allowed
@@ -142,7 +151,10 @@ building_infres_rice_farm = {
 building_infres_maize_farm = {
 	can_build_private = {
 		OR = {
-			scope:investor_country = { is_player = yes }
+			AND = {
+				scope:investor_country = { is_player = yes }
+				has_game_rule = infres_private_construction_allowed
+			}
 			AND = {
 				has_game_rule = infres_player_and_ai_allowed
 				has_game_rule = infres_private_construction_allowed
@@ -188,7 +200,10 @@ building_infres_maize_farm = {
 building_infres_millet_farm = {
 	can_build_private = {
 		OR = {
-			scope:investor_country = { is_player = yes }
+			AND = {
+				scope:investor_country = { is_player = yes }
+				has_game_rule = infres_private_construction_allowed
+			}
 			AND = {
 				has_game_rule = infres_player_and_ai_allowed
 				has_game_rule = infres_private_construction_allowed
@@ -234,7 +249,10 @@ building_infres_millet_farm = {
 building_infres_livestock_ranch = {
 	can_build_private = {
 		OR = {
-			scope:investor_country = { is_player = yes }
+			AND = {
+				scope:investor_country = { is_player = yes }
+				has_game_rule = infres_private_construction_allowed
+			}
 			AND = {
 				has_game_rule = infres_player_and_ai_allowed
 				has_game_rule = infres_private_construction_allowed
@@ -282,7 +300,10 @@ building_infres_vineyard = {
 
 	can_build_private = {
 		OR = {
-			scope:investor_country = { is_player = yes }
+			AND = {
+				scope:investor_country = { is_player = yes }
+				has_game_rule = infres_private_construction_allowed
+			}
 			AND = {
 				has_game_rule = infres_player_and_ai_allowed
 				has_game_rule = infres_private_construction_allowed

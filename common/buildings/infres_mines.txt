@@ -1,7 +1,10 @@
 ﻿building_infres_coal_mine = {
 	can_build_private = {
 		OR = {
-			scope:investor_country = { is_player = yes }
+			AND = {
+				scope:investor_country = { is_player = yes }
+				has_game_rule = infres_private_construction_allowed
+			}
 			AND = {
 				has_game_rule = infres_player_and_ai_allowed
 				has_game_rule = infres_private_construction_allowed
@@ -43,7 +46,10 @@
 building_infres_iron_mine = {
 	can_build_private = {
 		OR = {
-			scope:investor_country = { is_player = yes }
+			AND = {
+				scope:investor_country = { is_player = yes }
+				has_game_rule = infres_private_construction_allowed
+			}
 			AND = {
 				has_game_rule = infres_player_and_ai_allowed
 				has_game_rule = infres_private_construction_allowed
@@ -86,7 +92,10 @@ building_infres_iron_mine = {
 building_infres_lead_mine = {
 	can_build_private = {
 		OR = {
-			scope:investor_country = { is_player = yes }
+			AND = {
+				scope:investor_country = { is_player = yes }
+				has_game_rule = infres_private_construction_allowed
+			}
 			AND = {
 				has_game_rule = infres_player_and_ai_allowed
 				has_game_rule = infres_private_construction_allowed
@@ -127,7 +136,10 @@ building_infres_lead_mine = {
 building_infres_sulfur_mine = {
 	can_build_private = {
 		OR = {
-			scope:investor_country = { is_player = yes }
+			AND = {
+				scope:investor_country = { is_player = yes }
+				has_game_rule = infres_private_construction_allowed
+			}
 			AND = {
 				has_game_rule = infres_player_and_ai_allowed
 				has_game_rule = infres_private_construction_allowed
@@ -166,7 +178,7 @@ building_infres_sulfur_mine = {
  }
 
 building_infres_gold_mine = {
-	can_build_private = { scope:investor_country = { is_player = yes } }
+	can_build_private = { always = no }
 	can_build_government = { scope:investor_country = { is_player = yes } }
 
 	ai_nationalization_desire = -0.25
@@ -225,7 +237,10 @@ building_infres_gold_field = {
 building_infres_copper_mine = {
 	can_build_private = {
 		OR = {
-			scope:investor_country = { is_player = yes }
+			AND = {
+				scope:investor_country = { is_player = yes }
+				has_game_rule = infres_private_construction_allowed
+			}
 			AND = {
 				has_game_rule = infres_player_and_ai_allowed
 				has_game_rule = infres_private_construction_allowed

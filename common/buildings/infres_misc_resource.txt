@@ -1,7 +1,10 @@
 ﻿building_infres_logging_camp = {
 	can_build_private = {
 		OR = {
-			scope:investor_country = { is_player = yes }
+			AND = {
+				scope:investor_country = { is_player = yes }
+				has_game_rule = infres_private_construction_allowed
+			}
 			AND = {
 				has_game_rule = infres_player_and_ai_allowed
 				has_game_rule = infres_private_construction_allowed
@@ -37,7 +40,10 @@
 building_infres_rubber_plantation = {
 	can_build_private = {
 		OR = {
-			scope:investor_country = { is_player = yes }
+			AND = {
+				scope:investor_country = { is_player = yes }
+				has_game_rule = infres_private_construction_allowed
+			}
 			AND = {
 				has_game_rule = infres_player_and_ai_allowed
 				has_game_rule = infres_private_construction_allowed
@@ -80,7 +86,10 @@ building_infres_rubber_plantation = {
 building_infres_fishing_wharf = {
 	can_build_private = {
 		OR = {
-			scope:investor_country = { is_player = yes }
+			AND = {
+				scope:investor_country = { is_player = yes }
+				has_game_rule = infres_private_construction_allowed
+			}
 			AND = {
 				has_game_rule = infres_player_and_ai_allowed
 				has_game_rule = infres_private_construction_allowed
@@ -119,7 +128,10 @@ building_infres_fishing_wharf = {
 building_infres_whaling_station = {
 	can_build_private = {
 		OR = {
-			scope:investor_country = { is_player = yes }
+			AND = {
+				scope:investor_country = { is_player = yes }
+				has_game_rule = infres_private_construction_allowed
+			}
 			AND = {
 				has_game_rule = infres_player_and_ai_allowed
 				has_game_rule = infres_private_construction_allowed
@@ -163,7 +175,10 @@ building_infres_whaling_station = {
 building_infres_oil_rig = {
 	can_build_private = {
 		OR = {
-			scope:investor_country = { is_player = yes }
+			AND = {
+				scope:investor_country = { is_player = yes }
+				has_game_rule = infres_private_construction_allowed
+			}
 			AND = {
 				has_game_rule = infres_player_and_ai_allowed
 				has_game_rule = infres_private_construction_allowed

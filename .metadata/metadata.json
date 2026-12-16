@@ -1,11 +1,11 @@
 {
   "name": "Infinite Resources Buildings (折叠面板本地版)",
   "id": "local.infinite-resources-buildings-collapsible",
-  "version": "0.9.5-ui1-fix1",
+  "version": "0.9.5-ui1-fix2",
   "supported_game_version": "1.15.*",
   "game_id": "victoria3",
   "picture": "thumbnail.png",
-  "short_description": "Local copy of Infinite Resources Buildings (0.9.5, Workshop 2933097584) with collapsible State Panel UI, 1.15.3 company/building/localization bugfixes, and player-company-only private investment under default rule.",
+  "short_description": "Local copy of Infinite Resources Buildings (0.9.5, Workshop 2933097584) with collapsible State Panel UI and 1.15.3 company/building/localization bugfixes.",
   "tags": [
     "1.15",
     "UI",

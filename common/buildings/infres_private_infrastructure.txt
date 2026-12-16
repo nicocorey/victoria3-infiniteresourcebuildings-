@@ -17,12 +17,6 @@ TRY_INJECT:building_manor_house = {
 					}
 					multiply = 2.0
 				}
-				if = {
-					limit = {
-						has_game_rule = infres_private_construction_not_allowed
-					}
-					multiply = 0
-				}
 			}
 		}
 		bg_infres_ranching_score = {
@@ -39,12 +33,6 @@ TRY_INJECT:building_manor_house = {
 						}
 					}
 					multiply = 2.0
-				}
-				if = {
-					limit = {
-						has_game_rule = infres_private_construction_not_allowed
-					}
-					multiply = 0
 				}
 			}
 		}
@@ -63,72 +51,36 @@ TRY_INJECT:building_manor_house = {
 					}
 					multiply = 2.0
 				}
-				if = {
-					limit = {
-						has_game_rule = infres_private_construction_not_allowed
-					}
-					multiply = 0
-				}
 			}
 		}
 		bg_infres_mining_score = {
 			group = "bg_infres_mining"
 			score = {
 				value = 0.0
-				if = {
-					limit = {
-						has_game_rule = infres_private_construction_not_allowed
-					}
-					multiply = 0
-				}
 			}
 		}
 		bg_infres_logging_score = {
 			group = "bg_infres_logging"
 			score = {
 				value = 0.1
-				if = {
-					limit = {
-						has_game_rule = infres_private_construction_not_allowed
-					}
-					multiply = 0
-				}
 			}
 		}
 		bg_infres_rubber_score = {
 			group = "bg_infres_rubber"
 			score = {
 				value = 0.1
-				if = {
-					limit = {
-						has_game_rule = infres_private_construction_not_allowed
-					}
-					multiply = 0
-				}
 			}
 		}
 		bg_infres_whaling_score = {
 			group = "bg_infres_whaling"
 			score = {
 				value = 0.25
-				if = {
-					limit = {
-						has_game_rule = infres_private_construction_not_allowed
-					}
-					multiply = 0
-				}
 			}
 		}
 		bg_infres_fishing_score = {
 			group = "bg_infres_fishing"
 			score = {
 				value = 0.25
-				if = {
-					limit = {
-						has_game_rule = infres_private_construction_not_allowed
-					}
-					multiply = 0
-				}
 			}
 		}
 	}
@@ -144,12 +96,6 @@ TRY_INJECT:building_financial_district = {
 				multiply = {
 					value = 1
 					add = modifier:country_financial_districts_buy_farms_likelihood
-				}
-				if = {
-					limit = {
-						has_game_rule = infres_private_construction_not_allowed
-					}
-					multiply = 0
 				}
 			}
 		}
@@ -168,12 +114,6 @@ TRY_INJECT:building_financial_district = {
 				multiply = {
 					value = 1
 					add = modifier:country_financial_districts_buy_farms_likelihood
-				}
-				if = {
-					limit = {
-						has_game_rule = infres_private_construction_not_allowed
-					}
-					multiply = 0
 				}
 			}
 		}
@@ -192,12 +132,6 @@ TRY_INJECT:building_financial_district = {
 				multiply = {
 					value = 1
 					add = modifier:country_financial_districts_buy_farms_likelihood
-				}
-				if = {
-					limit = {
-						has_game_rule = infres_private_construction_not_allowed
-					}
-					multiply = 0
 				}
 			}
 		}
@@ -224,12 +158,6 @@ TRY_INJECT:building_financial_district = {
 					}
 					multiply = 0.75
 				}
-				if = {
-					limit = {
-						has_game_rule = infres_private_construction_not_allowed
-					}
-					multiply = 0
-				}
 			}
 		}
 		bg_infres_logging_score = {
@@ -242,12 +170,6 @@ TRY_INJECT:building_financial_district = {
 						has_law_or_variant = law_type:law_traditionalism
 					}
 					multiply = 0.5
-				}
-				if = {
-					limit = {
-						has_game_rule = infres_private_construction_not_allowed
-					}
-					multiply = 0
 				}
 			}
 		}
@@ -262,12 +184,6 @@ TRY_INJECT:building_financial_district = {
 					}
 					multiply = 0.5
 				}
-				if = {
-					limit = {
-						has_game_rule = infres_private_construction_not_allowed
-					}
-					multiply = 0
-				}
 			}
 		}
 		bg_infres_whaling_score = {
@@ -281,12 +197,6 @@ TRY_INJECT:building_financial_district = {
 					}
 					multiply = 0.5
 				}
-				if = {
-					limit = {
-						has_game_rule = infres_private_construction_not_allowed
-					}
-					multiply = 0
-				}
 			}
 		}
 		bg_infres_fishing_score = {
@@ -299,12 +209,6 @@ TRY_INJECT:building_financial_district = {
 						has_law_or_variant = law_type:law_traditionalism
 					}
 					multiply = 0.5
-				}
-				if = {
-					limit = {
-						has_game_rule = infres_private_construction_not_allowed
-					}
-					multiply = 0
 				}
 			}
 		}
@@ -330,12 +234,6 @@ TRY_INJECT:building_financial_district = {
 						has_law_or_variant = law_type:law_agrarianism
 					}
 					multiply = 0.75
-				}
-				if = {
-					limit = {
-						has_game_rule = infres_private_construction_not_allowed
-					}
-					multiply = 0
 				}
 			}
 		}
