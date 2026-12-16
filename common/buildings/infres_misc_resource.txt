@@ -1,10 +1,7 @@
 ﻿building_infres_logging_camp = {
 	can_build_private = {
 		OR = {
-			AND = {
-				scope:investor_country = { is_player = yes }
-				has_game_rule = infres_private_construction_allowed
-			}
+			scope:investor_country = { is_player = yes }
 			AND = {
 				has_game_rule = infres_player_and_ai_allowed
 				has_game_rule = infres_private_construction_allowed
@@ -40,10 +37,7 @@
 building_infres_rubber_plantation = {
 	can_build_private = {
 		OR = {
-			AND = {
-				scope:investor_country = { is_player = yes }
-				has_game_rule = infres_private_construction_allowed
-			}
+			scope:investor_country = { is_player = yes }
 			AND = {
 				has_game_rule = infres_player_and_ai_allowed
 				has_game_rule = infres_private_construction_allowed
@@ -75,6 +69,7 @@ building_infres_rubber_plantation = {
 
 	production_method_groups = {
 		pmg_base_building_rubber_plantation
+		pmg_rubber_exploitation
 		pmg_train_automation_building_rubber_plantation
 	}
 	ownership_type = self
@@ -85,10 +80,7 @@ building_infres_rubber_plantation = {
 building_infres_fishing_wharf = {
 	can_build_private = {
 		OR = {
-			AND = {
-				scope:investor_country = { is_player = yes }
-				has_game_rule = infres_private_construction_allowed
-			}
+			scope:investor_country = { is_player = yes }
 			AND = {
 				has_game_rule = infres_player_and_ai_allowed
 				has_game_rule = infres_private_construction_allowed
@@ -127,10 +119,7 @@ building_infres_fishing_wharf = {
 building_infres_whaling_station = {
 	can_build_private = {
 		OR = {
-			AND = {
-				scope:investor_country = { is_player = yes }
-				has_game_rule = infres_private_construction_allowed
-			}
+			scope:investor_country = { is_player = yes }
 			AND = {
 				has_game_rule = infres_player_and_ai_allowed
 				has_game_rule = infres_private_construction_allowed
@@ -174,10 +163,7 @@ building_infres_whaling_station = {
 building_infres_oil_rig = {
 	can_build_private = {
 		OR = {
-			AND = {
-				scope:investor_country = { is_player = yes }
-				has_game_rule = infres_private_construction_allowed
-			}
+			scope:investor_country = { is_player = yes }
 			AND = {
 				has_game_rule = infres_player_and_ai_allowed
 				has_game_rule = infres_private_construction_allowed

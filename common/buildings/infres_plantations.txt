@@ -3,10 +3,7 @@
 building_infres_coffee_plantation = {
 	can_build_private = {
 		OR = {
-			AND = {
-				scope:investor_country = { is_player = yes }
-				has_game_rule = infres_private_construction_allowed
-			}
+			scope:investor_country = { is_player = yes }
 			AND = {
 				has_game_rule = infres_player_and_ai_allowed
 				has_game_rule = infres_private_construction_allowed
@@ -48,10 +45,7 @@ building_infres_coffee_plantation = {
 building_infres_cotton_plantation = {
 	can_build_private = {
 		OR = {
-			AND = {
-				scope:investor_country = { is_player = yes }
-				has_game_rule = infres_private_construction_allowed
-			}
+			scope:investor_country = { is_player = yes }
 			AND = {
 				has_game_rule = infres_player_and_ai_allowed
 				has_game_rule = infres_private_construction_allowed
@@ -92,10 +86,7 @@ building_infres_cotton_plantation = {
 building_infres_dye_plantation = {
 	can_build_private = {
 		OR = {
-			AND = {
-				scope:investor_country = { is_player = yes }
-				has_game_rule = infres_private_construction_allowed
-			}
+			scope:investor_country = { is_player = yes }
 			AND = {
 				has_game_rule = infres_player_and_ai_allowed
 				has_game_rule = infres_private_construction_allowed
@@ -139,7 +130,6 @@ building_infres_opium_plantation = {
 			AND = {
 				scope:investor_country = { is_player = yes }
 				owner = { NOT = { is_banning_goods = g:opium } }
-				has_game_rule = infres_private_construction_allowed
 			}
 			AND = {
 				owner = { NOT = { is_banning_goods = g:opium } }
@@ -186,10 +176,7 @@ building_infres_opium_plantation = {
 building_infres_tea_plantation = {
 	can_build_private = {
 		OR = {
-			AND = {
-				scope:investor_country = { is_player = yes }
-				has_game_rule = infres_private_construction_allowed
-			}
+			scope:investor_country = { is_player = yes }
 			AND = {
 				has_game_rule = infres_player_and_ai_allowed
 				has_game_rule = infres_private_construction_allowed
@@ -230,10 +217,7 @@ building_infres_tea_plantation = {
 building_infres_tobacco_plantation = {
 	can_build_private = {
 		OR = {
-			AND = {
-				scope:investor_country = { is_player = yes }
-				has_game_rule = infres_private_construction_allowed
-			}
+			scope:investor_country = { is_player = yes }
 			AND = {
 				has_game_rule = infres_player_and_ai_allowed
 				has_game_rule = infres_private_construction_allowed
@@ -275,10 +259,7 @@ building_infres_tobacco_plantation = {
 building_infres_sugar_plantation = {
 	can_build_private = {
 		OR = {
-			AND = {
-				scope:investor_country = { is_player = yes }
-				has_game_rule = infres_private_construction_allowed
-			}
+			scope:investor_country = { is_player = yes }
 			AND = {
 				has_game_rule = infres_player_and_ai_allowed
 				has_game_rule = infres_private_construction_allowed
@@ -320,10 +301,7 @@ building_infres_sugar_plantation = {
 building_infres_banana_plantation = {
 	can_build_private = {
 		OR = {
-			AND = {
-				scope:investor_country = { is_player = yes }
-				has_game_rule = infres_private_construction_allowed
-			}
+			scope:investor_country = { is_player = yes }
 			AND = {
 				has_game_rule = infres_player_and_ai_allowed
 				has_game_rule = infres_private_construction_allowed
@@ -364,10 +342,7 @@ building_infres_banana_plantation = {
 building_infres_silk_plantation = {
 	can_build_private = {
 		OR = {
-			AND = {
-				scope:investor_country = { is_player = yes }
-				has_game_rule = infres_private_construction_allowed
-			}
+			scope:investor_country = { is_player = yes }
 			AND = {
 				has_game_rule = infres_player_and_ai_allowed
 				has_game_rule = infres_private_construction_allowed
